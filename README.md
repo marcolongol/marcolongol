@@ -19,6 +19,8 @@
 
 ### 🚀 Featured projects
 
+🌐 **[marcolongo.dev](https://marcolongo.dev)**: my personal site and blog.
+
 <table>
   <tr>
     <td><a href="https://github.com/marcolongol/omninix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=marcolongol&repo=omninix&hide_border=true&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=marcolongol&repo=omninix&hide_border=true&theme=default" alt="omninix" /></picture></a></td>
