@@ -53,12 +53,11 @@
 **Tooling**<br />
 <img src="https://img.shields.io/badge/Nx-0C0C0D?style=flat-square&logo=nx&logoColor=white" alt="Nx" /> <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" /> <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" /> <img src="https://img.shields.io/badge/Renovate-308BE3?style=flat-square&logo=renovate&logoColor=white" alt="Renovate" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/1Password-145FE4?style=flat-square&logo=1password&logoColor=white" alt="1Password" />
 
-### 📊 GitHub stats
+### 📊 Top languages
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=marcolongol&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api?username=marcolongol&show_icons=true&hide_border=true&include_all_commits=true&theme=default" alt="GitHub stats" width="49%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolongol&layout=compact&hide_border=true&langs_count=8&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolongol&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages" width="41%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolongol&layout=compact&hide_border=true&langs_count=8&hide=yaml,html,smarty&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolongol&layout=compact&hide_border=true&langs_count=8&hide=yaml,html,smarty&theme=default" alt="Top languages" /></picture>
 
 </div>
 
