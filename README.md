@@ -16,7 +16,6 @@
 - ☸️ I run a bare-metal Kubernetes cluster at home: Talos Linux, Flux, Cilium, Envoy Gateway, SOPS and Renovate.
 - 🧩 I build full-stack apps in Nx monorepos with Angular and NestJS, and write my own [Nx plugins](https://github.com/marcolongol/nx-extensions).
 - 🐍 I reach for Python for data pipelines, ETL and command-line tools.
-- 🤖 Renovate keeps all of it up to date, driven by shared presets in [`.github`](https://github.com/marcolongol/.github).
 
 ### 🚀 Featured projects
 
