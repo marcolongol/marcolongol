@@ -60,8 +60,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=marcolongol&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api?username=marcolongol&show_icons=true&hide_border=true&include_all_commits=true&theme=default" alt="GitHub stats" width="49%" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolongol&layout=compact&hide_border=true&langs_count=8&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolongol&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages" width="41%" /></picture>
 
-<img src="https://raw.githubusercontent.com/marcolongol/marcolongol/metrics/github-metrics.svg" alt="Metrics" />
-
 </div>
 
 ### 🐍 Contributions
